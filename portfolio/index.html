@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Private page: not linked from the site, kept out of search results and the sitemap. Share the link directly. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1F3A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bekrow Development | Project Portfolio">
+<meta property="og:description" content="Bank branch, healthcare, heritage and residential projects delivered by the Bekrow team.">
+<meta property="og:url" content="https://bekrow.ca/portfolio/">
+<meta property="og:image" content="https://bekrow.ca/portfolio/img/IMG_1879.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<title>Bekrow Project Portfolio</title>
+<meta name="description" content="Project portfolio of the Bekrow Development team: bank branch, healthcare, heritage and residential projects, 2021–2024.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: navy masthead + hero matching bekrow.ca, then one band per project: text column beside a photo grid */
+:root{--navy:#0B1F3A;--deep:#071528;--amber:#E8A33D;--bg:#FFFFFF;--panel:#F3F5F8;--ink:#1A2433;--head:#0B1F3A;--slate:#4A5568;--line:#E2E6EC;--note:#FFF6E6;--display:Archivo,Inter,system-ui,sans-serif;--body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1424;--panel:#0F1C31;--ink:#DCE3EE;--head:#F1F4F9;--slate:#9DAAC0;--line:#1F2F49;--note:#1E1A12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1424;--panel:#0F1C31;--ink:#DCE3EE;--head:#F1F4F9;--slate:#9DAAC0;--line:#1F2F49;--note:#1E1A12;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--navy)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);color:var(--head);margin:0;line-height:1.08;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.mast{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);border-bottom:1px solid rgba(255,255,255,.08)}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{text-decoration:none;color:#fff;line-height:1}
+.logo b{display:block;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.18em}
+.logo small{display:block;font-size:10px;letter-spacing:.34em;font-weight:600;margin-top:4px;color:#C9D3E0}
+.btn{display:inline-flex;align-items:center;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.04em;padding:11px 18px;text-decoration:none;background:var(--amber);color:var(--navy);white-space:nowrap}
+.btn:hover{background:#F2B755}
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding-block:64px 72px}
+.eyebrow{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0 0 14px}
+.hero h1{color:#fff;font-size:clamp(36px,5.4vw,60px);font-weight:800;letter-spacing:-.02em}
+.hero .lead{font-size:18px;color:#C9D3E0;max-width:34em;margin:20px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.stats div{display:flex;flex-direction:column}
+.stats b{font-family:var(--display);font-size:30px;color:var(--amber);font-variant-numeric:tabular-nums;line-height:1.1}
+.stats span{font-size:13px;color:#C9D3E0}
+.hero-img{position:relative}
+.hero-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-img figcaption{position:absolute;left:0;bottom:0;background:var(--amber);color:var(--navy);font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px}
+.note{background:var(--note);border-left:4px solid var(--amber)}
+.note .wrap{padding-block:20px}
+.note p{margin:0;max-width:62em;font-size:15px;color:var(--ink)}
+.note b{font-family:var(--display);color:var(--head)}
+.index{padding-block:56px 24px}
+.index h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:24px}
+.tnote{font-size:13px;color:var(--slate);margin:14px 0 0}
+.index ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.index a{display:flex;gap:12px;align-items:center;text-decoration:none;background:var(--panel);padding:8px;border:1px solid var(--line);transition:border-color .15s}
+.index a:hover{border-color:var(--amber)}
+.index img{width:72px;height:56px;object-fit:cover;flex:none}
+.index span{display:flex;flex-direction:column;min-width:0;line-height:1.3}
+.index b{font-family:var(--display);font-size:15px;color:var(--head)}
+.index small{color:var(--slate);font-size:13px}
+.proj{padding-block:56px;border-top:1px solid var(--line);scroll-margin-top:80px}
+.proj .in{}
+.proj-head{max-width:52em}
+.meta{font-family:var(--display);font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin:0 0 10px}
+.proj h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.01em}
+.proj h2 span{font-weight:600;color:var(--slate)}
+.sum{font-size:17px;margin:14px 0 0;max-width:40em}
+.scope{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.scope li{font-size:13.5px;border:1px solid var(--line);background:var(--panel);padding:5px 11px}
+.grid{margin-top:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:10px;grid-auto-flow:dense}
+.ph{all:unset;cursor:zoom-in;display:block;overflow:hidden;background:var(--panel);position:relative}
+.ph:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.ph:hover img{transform:scale(1.03)}
+.ph.lead{grid-column:span 2;grid-row:span 2}
+.ph.tall{grid-row:span 2}
+.cta{background:var(--navy);color:#fff;margin-top:24px}
+.cta .wrap{padding-block:56px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+.cta h2{color:#fff;font-size:clamp(26px,3.4vw,38px);font-weight:800}
+.cta p{color:#C9D3E0;margin:8px 0 0}
+.lines{display:flex;flex-direction:column;gap:4px;font-family:var(--display);font-weight:700;font-size:20px}
+.lines a{text-decoration:none} .lines a:hover{color:var(--amber)}
+footer{background:var(--deep);color:#8FA0B8;font-size:13px}
+footer .wrap{padding-block:20px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1400px);max-height:92vh}
+dialog::backdrop{background:rgba(7,21,40,.9)}
+dialog img{display:block;max-width:100%;max-height:86vh;width:auto;height:auto;margin:0 auto}
+.lb-bar{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.lb-bar button{font:600 14px var(--body);background:#fff;color:var(--navy);border:0;padding:9px 16px;cursor:pointer}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:32px;padding-block:40px 48px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
+@media (max-width:560px){.mast .pdf{display:none}}
+@media (max-width:480px){.mast .btn{padding:9px 12px;font-size:13px}.grid{grid-auto-rows:120px}}
+@media (prefers-reduced-motion:reduce){.ph img{transition:none}}
+
+/* ---- motion: everything below only applies when JS is on and motion is allowed ---- */
+html{scroll-behavior:smooth}
+.mast{position:sticky}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--amber);transform-origin:0 50%;transform:scaleX(0);z-index:1}
+@media (prefers-reduced-motion:no-preference){
+ @keyframes up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+ @keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+ @keyframes zoom{from{transform:scale(1.18)}to{transform:none}}
+ @keyframes tag{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+ .js .hero .eyebrow,.js .hero h1,.js .hero .lead{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+ .js .hero h1{animation-delay:.12s}.js .hero .lead{animation-delay:.24s}
+ .js .hero-img{animation:wipe 1.2s cubic-bezier(.7,0,.2,1) .15s both;overflow:hidden}
+ .js .hero-img img{animation:zoom 1.8s cubic-bezier(.2,.7,.2,1) .15s both}
+ .js .hero-img figcaption{animation:tag .7s cubic-bezier(.2,.7,.2,1) 1.1s both}
+ .js .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+ .js .rv.in{opacity:1;transform:none}
+ .js .meta.rv{transform:translateX(-24px)}
+ .js .meta.rv.in{transform:none}
+ .js .proj h2.rv::after{content:"";display:block;width:56px;height:4px;background:var(--amber);margin-top:18px;transform:scaleX(0);transform-origin:0 50%;transition:transform .9s cubic-bezier(.7,0,.2,1) .35s}
+ .js .proj h2.rv.in::after{transform:scaleX(1)}
+ .js .ph{clip-path:inset(100% 0 0 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1) var(--d,0ms)}
+ .js .ph img{transform:scale(1.2);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+ .js .ph.in{clip-path:inset(0 0 0 0)}
+ .js .ph.in img{transform:none}
+ .js .ph.done{clip-path:none;transition:none}
+ .js .ph.done img{transition:transform .4s}
+ .js .ph.done:hover img{transform:scale(1.04)}
+ dialog[open]{animation:up .35s cubic-bezier(.2,.7,.2,1)}
+ dialog[open]::backdrop{animation:fade .35s ease}
+ @keyframes fade{from{opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="mast"><div class="prog" aria-hidden="true"></div><div class="wrap">
+  <a class="logo" href="https://bekrow.ca/" aria-label="Bekrow Development home"><b>BEKROW</b><small>DEVELOPMENT LTD</small></a>
+  <span style="display:flex;gap:10px;align-items:center"><a class="pdf" href="Bekrow-Team-Portfolio.pdf" style="color:#fff;font-size:14px;font-weight:600;white-space:nowrap">Download PDF</a><a class="btn" href="/#contact">Request a quote</a></span>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Project portfolio · 2021–2024</p>
+    <h1>Our team’s project experience</h1>
+    <p class="lead">Bank branches, healthcare, heritage and residential work, led on site by the people who now run Bekrow Development.</p>
+  </div>
+  <figure class="hero-img" style="margin:0"><img src="img/IMG_1879.jpg" alt="Completed BMO branch with advice desks, red chairs and slatted wood wall" width="1600" height="1200"><figcaption>BMO branch · 2024</figcaption></figure>
+</div></section>
+<section class="index wrap" aria-labelledby="ix"><h2 id="ix">Selected Projects</h2><ul><li><a href="#bmo-2024"><img src="img/sm/IMG_1879.jpg" alt="" loading="lazy" width="320" height="240"><span><b>BMO · Bank branch fit-out</b><small>Calgary, AB · 2024</small></span></a></li><li><a href="#bmo-2023"><img src="img/sm/BMO_2.jpg" alt="" loading="lazy" width="320" height="240"><span><b>BMO · Branch exterior and interior build-out</b><small>Port Coquitlam, BC · 2023</small></span></a></li><li><a href="#cibc-winnipeg"><img src="img/sm/Cibc_2.jpg" alt="" loading="lazy" width="320" height="240"><span><b>CIBC · Downtown branch renovation</b><small>Winnipeg, MB · 2024</small></span></a></li><li><a href="#cibc-st-vital"><img src="img/sm/20231030_081039.jpg" alt="" loading="lazy" width="320" height="240"><span><b>CIBC · St. Vital branch renovation</b><small>Winnipeg, MB · 2023</small></span></a></li><li><a href="#rbc"><img src="img/sm/IMG_0103.jpg" alt="" loading="lazy" width="320" height="240"><span><b>RBC · Branch renovation</b><small>Richmond, BC · 2024</small></span></a></li><li><a href="#fraser-health"><img src="img/sm/20240214_093518.jpg" alt="" loading="lazy" width="320" height="240"><span><b>Fraser Health · Clinic reception renovation</b><small>British Columbia · 2024</small></span></a></li><li><a href="#presidents-house"><img src="img/sm/Presidents_house_3.jpg" alt="" loading="lazy" width="320" height="240"><span><b>President&#x27;s House · Heritage residence</b><small>Trinidad &amp; Tobago · 2022</small></span></a></li><li><a href="#director-residence"><img src="img/sm/bank_director_house.jpg" alt="" loading="lazy" width="320" height="240"><span><b>Custom residence exterior</b><small>Trinidad &amp; Tobago · 2021</small></span></a></li><li><a href="#balandra"><img src="img/sm/Balandra_2.jpg" alt="" loading="lazy" width="320" height="240"><span><b>Balandra beach house</b><small>Trinidad &amp; Tobago · 2021</small></span></a></li></ul><p class="tnote">Projects shown represent the experience of Bekrow team members.</p></section>
+<div class="wrap"><section class="proj" id="bmo-2024">
+  <div class="proj-head">
+    <p class="meta">BMO · Financial services · 2024</p>
+    <h2>BMO <span>Bank branch fit-out</span></h2>
+    <p class="sum">Full gut and renovation of a BMO branch, from the open banking floor to staff areas. Completed in three weeks, working around the clock and through weekends, and delivered on schedule.</p>
+    <ul class="scope"><li>Open-plan banking floor with advice pods and feature slat wall</li><li>Glass-front private offices along the perimeter</li><li>ATM vestibule and entrance</li><li>Boardroom, staff room and back-of-house</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/IMG_1879.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 1"><img src="img/sm/IMG_1879.jpg" alt="BMO bank branch fit-out, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_1826.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 2"><img src="img/sm/IMG_1826.jpg" alt="BMO bank branch fit-out, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20241005_171044.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 3"><img src="img/sm/20241005_171044.jpg" alt="BMO bank branch fit-out, photo 3" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_1821.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 4"><img src="img/sm/IMG_1821.jpg" alt="BMO bank branch fit-out, photo 4" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_1883.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 5"><img src="img/sm/IMG_1883.jpg" alt="BMO bank branch fit-out, photo 5" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20241005_163751.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 6"><img src="img/sm/20241005_163751.jpg" alt="BMO bank branch fit-out, photo 6" width="1600" height="1200" loading="lazy"></button><button class="ph tall" type="button" data-src="img/IMG_1833.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 7"><img src="img/sm/IMG_1833.jpg" alt="BMO bank branch fit-out, photo 7" width="1200" height="1600" loading="lazy"></button><button class="ph tall" type="button" data-src="img/IMG_1851.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 8"><img src="img/sm/IMG_1851.jpg" alt="BMO bank branch fit-out, photo 8" width="1200" height="1600" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_1897.jpg" aria-label="Enlarge: BMO bank branch fit-out, photo 9"><img src="img/sm/IMG_1897.jpg" alt="BMO bank branch fit-out, photo 9" width="1600" height="1200" loading="lazy"></button></div>
+</section><section class="proj" id="bmo-2023">
+  <div class="proj-head">
+    <p class="meta">BMO · Financial services · 2023</p>
+    <h2>BMO <span>Branch exterior and interior build-out</span></h2>
+    <p class="sum">Full gut and renovation of a BMO branch, including the exterior envelope, carried from framing through to opening day. Delivered on schedule.</p>
+    <ul class="scope"><li>Roof parapet and exterior wall framing, sheathing and air barrier</li><li>Exterior cladding and signage</li><li>Interior banking floor and client lounge</li><li>Staff kitchen</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/BMO_2.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 1"><img src="img/sm/BMO_2.jpg" alt="BMO branch exterior and interior build-out, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/BMO_3.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 2"><img src="img/sm/BMO_3.jpg" alt="BMO branch exterior and interior build-out, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20230803_150533.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 3"><img src="img/sm/20230803_150533.jpg" alt="BMO branch exterior and interior build-out, photo 3" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20230804_145659.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 4"><img src="img/sm/20230804_145659.jpg" alt="BMO branch exterior and interior build-out, photo 4" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20230824_144826.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 5"><img src="img/sm/20230824_144826.jpg" alt="BMO branch exterior and interior build-out, photo 5" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20230824_144237.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 6"><img src="img/sm/20230824_144237.jpg" alt="BMO branch exterior and interior build-out, photo 6" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/BMO_5.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 7"><img src="img/sm/BMO_5.jpg" alt="BMO branch exterior and interior build-out, photo 7" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/BMO.jpg" aria-label="Enlarge: BMO branch exterior and interior build-out, photo 8"><img src="img/sm/BMO.jpg" alt="BMO branch exterior and interior build-out, photo 8" width="1600" height="1200" loading="lazy"></button></div>
+</section><section class="proj" id="cibc-winnipeg">
+  <div class="proj-head">
+    <p class="meta">CIBC · Financial services · 2024 · Winnipeg, MB</p>
+    <h2>CIBC <span>Downtown branch renovation</span></h2>
+    <p class="sum">Full gut and renovation of a large CIBC branch inside an occupied building. Completed in three weeks, working around the clock and through weekends, and delivered on schedule.</p>
+    <ul class="scope"><li>Teller line and welcome desk</li><li>Meeting rooms and glass partitions</li><li>Workrooms and millwork</li><li>Staff washrooms</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/Cibc_2.jpg" aria-label="Enlarge: CIBC downtown branch renovation, photo 1"><img src="img/sm/Cibc_2.jpg" alt="CIBC downtown branch renovation, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/cibc_3.jpg" aria-label="Enlarge: CIBC downtown branch renovation, photo 2"><img src="img/sm/cibc_3.jpg" alt="CIBC downtown branch renovation, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_0239.jpg" aria-label="Enlarge: CIBC downtown branch renovation, photo 3"><img src="img/sm/IMG_0239.jpg" alt="CIBC downtown branch renovation, photo 3" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20240501_074807.jpg" aria-label="Enlarge: CIBC downtown branch renovation, photo 4"><img src="img/sm/20240501_074807.jpg" alt="CIBC downtown branch renovation, photo 4" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_0220.jpg" aria-label="Enlarge: CIBC downtown branch renovation, photo 5"><img src="img/sm/IMG_0220.jpg" alt="CIBC downtown branch renovation, photo 5" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_0211.jpg" aria-label="Enlarge: CIBC downtown branch renovation, photo 6"><img src="img/sm/IMG_0211.jpg" alt="CIBC downtown branch renovation, photo 6" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_0241.jpg" aria-label="Enlarge: CIBC downtown branch renovation, photo 7"><img src="img/sm/IMG_0241.jpg" alt="CIBC downtown branch renovation, photo 7" width="1600" height="1200" loading="lazy"></button></div>
+</section><section class="proj" id="cibc-st-vital">
+  <div class="proj-head">
+    <p class="meta">CIBC · Financial services · 2023 · Winnipeg, MB</p>
+    <h2>CIBC <span>St. Vital branch renovation</span></h2>
+    <p class="sum">Full gut and renovation of a CIBC branch, with a new teller line, welcome desk, feature walls and glass-front offices. Completed in three weeks, working around the clock and through weekends, and delivered on schedule.</p>
+    <ul class="scope"><li>Teller line and queuing</li><li>Welcome desk and branded feature walls</li><li>Glass-front private offices</li><li>Flooring throughout</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/20231030_081039.jpg" aria-label="Enlarge: CIBC st. vital branch renovation, photo 1"><img src="img/sm/20231030_081039.jpg" alt="CIBC st. vital branch renovation, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20231030_081130.jpg" aria-label="Enlarge: CIBC st. vital branch renovation, photo 2"><img src="img/sm/20231030_081130.jpg" alt="CIBC st. vital branch renovation, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20231030_081023.jpg" aria-label="Enlarge: CIBC st. vital branch renovation, photo 3"><img src="img/sm/20231030_081023.jpg" alt="CIBC st. vital branch renovation, photo 3" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/CIBC.jpg" aria-label="Enlarge: CIBC st. vital branch renovation, photo 4"><img src="img/sm/CIBC.jpg" alt="CIBC st. vital branch renovation, photo 4" width="1600" height="1200" loading="lazy"></button><button class="ph tall" type="button" data-src="img/20231030_081157.jpg" aria-label="Enlarge: CIBC st. vital branch renovation, photo 5"><img src="img/sm/20231030_081157.jpg" alt="CIBC st. vital branch renovation, photo 5" width="1200" height="1600" loading="lazy"></button></div>
+</section><section class="proj" id="rbc">
+  <div class="proj-head">
+    <p class="meta">RBC · Financial services · 2024</p>
+    <h2>RBC <span>Branch renovation</span></h2>
+    <p class="sum">Full gut and renovation of an RBC branch, covering the client lounge, advice centre and teller counters. Completed in three weeks, working around the clock and through weekends, and delivered on schedule.</p>
+    <ul class="scope"><li>Client lounge and waiting area</li><li>Advice centre with custom millwork</li><li>Teller counters</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/IMG_0103.jpg" aria-label="Enlarge: RBC branch renovation, photo 1"><img src="img/sm/IMG_0103.jpg" alt="RBC branch renovation, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/IMG_0122.jpg" aria-label="Enlarge: RBC branch renovation, photo 2"><img src="img/sm/IMG_0122.jpg" alt="RBC branch renovation, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20240522_081123.jpg" aria-label="Enlarge: RBC branch renovation, photo 3"><img src="img/sm/20240522_081123.jpg" alt="RBC branch renovation, photo 3" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20240330_082529.jpg" aria-label="Enlarge: RBC branch renovation, photo 4"><img src="img/sm/20240330_082529.jpg" alt="RBC branch renovation, photo 4" width="1600" height="1200" loading="lazy"></button></div>
+</section><section class="proj" id="fraser-health">
+  <div class="proj-head">
+    <p class="meta">Fraser Health · Healthcare · 2024 · British Columbia</p>
+    <h2>Fraser Health <span>Clinic reception renovation</span></h2>
+    <p class="sum">New reception counter and glazed screens in a healthcare clinic that stayed open to patients during the work.</p>
+    <ul class="scope"><li>Reception counter with glass screens</li><li>Waiting area finishes</li><li>Work phased around clinic operations</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/20240214_093518.jpg" aria-label="Enlarge: Fraser Health clinic reception renovation, photo 1"><img src="img/sm/20240214_093518.jpg" alt="Fraser Health clinic reception renovation, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20240213_062140.jpg" aria-label="Enlarge: Fraser Health clinic reception renovation, photo 2"><img src="img/sm/20240213_062140.jpg" alt="Fraser Health clinic reception renovation, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20240301_005151.jpg" aria-label="Enlarge: Fraser Health clinic reception renovation, photo 3"><img src="img/sm/20240301_005151.jpg" alt="Fraser Health clinic reception renovation, photo 3" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20240301_005157.jpg" aria-label="Enlarge: Fraser Health clinic reception renovation, photo 4"><img src="img/sm/20240301_005157.jpg" alt="Fraser Health clinic reception renovation, photo 4" width="1600" height="1200" loading="lazy"></button></div>
+</section><section class="proj" id="presidents-house">
+  <div class="proj-head">
+    <p class="meta">President&#x27;s House · Institutional &amp; heritage · 2022</p>
+    <h2>President&#x27;s House <span>Heritage residence</span></h2>
+    <p class="sum">Interior work in a heritage residence: formal reception rooms, the main staircase hall, ornamental ceilings and new washrooms.</p>
+    <ul class="scope"><li>Formal reception and dining rooms</li><li>Staircase hall</li><li>Coffered ceilings and chandeliers</li><li>New washrooms</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/Presidents_house_3.jpg" aria-label="Enlarge: President&#x27;s House heritage residence, photo 1"><img src="img/sm/Presidents_house_3.jpg" alt="President&#x27;s House heritage residence, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/Presidents_house_4.jpg" aria-label="Enlarge: President&#x27;s House heritage residence, photo 2"><img src="img/sm/Presidents_house_4.jpg" alt="President&#x27;s House heritage residence, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/Presidents_House.jpg" aria-label="Enlarge: President&#x27;s House heritage residence, photo 3"><img src="img/sm/Presidents_House.jpg" alt="President&#x27;s House heritage residence, photo 3" width="1600" height="1200" loading="lazy"></button><button class="ph tall" type="button" data-src="img/Presidents_house_5.jpg" aria-label="Enlarge: President&#x27;s House heritage residence, photo 4"><img src="img/sm/Presidents_house_5.jpg" alt="President&#x27;s House heritage residence, photo 4" width="1200" height="1600" loading="lazy"></button><button class="ph " type="button" data-src="img/Presidents_house_2.jpg" aria-label="Enlarge: President&#x27;s House heritage residence, photo 5"><img src="img/sm/Presidents_house_2.jpg" alt="President&#x27;s House heritage residence, photo 5" width="1600" height="1200" loading="lazy"></button></div>
+</section><section class="proj" id="director-residence">
+  <div class="proj-head">
+    <p class="meta">Private client · Residential · 2021</p>
+    <h2>Custom residence exterior</h2>
+    <p class="sum">Exterior work on a two-storey custom home.</p>
+    <ul class="scope"><li>Exterior work</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/bank_director_house.jpg" aria-label="Enlarge: Private client custom residence exterior, photo 1"><img src="img/sm/bank_director_house.jpg" alt="Private client custom residence exterior, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/20211209_091501.jpg" aria-label="Enlarge: Private client custom residence exterior, photo 2"><img src="img/sm/20211209_091501.jpg" alt="Private client custom residence exterior, photo 2" width="1600" height="1200" loading="lazy"></button></div>
+</section><section class="proj" id="balandra">
+  <div class="proj-head">
+    <p class="meta">Private client · Residential · 2021</p>
+    <h2>Balandra beach house</h2>
+    <p class="sum">Hardwood deck, plunge pool and outdoor living space for a beachfront home.</p>
+    <ul class="scope"><li>Hardwood deck</li><li>Plunge pool</li><li>Outdoor living and dining</li></ul>
+  </div>
+  <div class="grid"><button class="ph lead" type="button" data-src="img/Balandra_2.jpg" aria-label="Enlarge: Private client balandra beach house, photo 1"><img src="img/sm/Balandra_2.jpg" alt="Private client balandra beach house, photo 1" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/Balandra_3.jpg" aria-label="Enlarge: Private client balandra beach house, photo 2"><img src="img/sm/Balandra_3.jpg" alt="Private client balandra beach house, photo 2" width="1600" height="1200" loading="lazy"></button><button class="ph " type="button" data-src="img/Balandra.jpg" aria-label="Enlarge: Private client balandra beach house, photo 3"><img src="img/sm/Balandra.jpg" alt="Private client balandra beach house, photo 3" width="1600" height="1200" loading="lazy"></button></div>
+</section></div>
+<section class="cta"><div class="wrap">
+  <div><h2>Planning a fit-out?</h2><p>Tell us about the space and timeline. We reply within one business day.</p></div>
+  <div class="lines"><a href="mailto:bayram@bekrow.ca">bayram@bekrow.ca</a><a href="tel:+15879695701">587-969-5701</a><a href="https://bekrow.ca/">bekrow.ca</a><a href="Bekrow-Team-Portfolio.pdf" style="font-size:15px;color:var(--amber)">Download PDF portfolio</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Bekrow Development Ltd. · Vancouver, BC</span><span>Photos taken by the Bekrow team. Client names and trademarks belong to their owners.</span></div></footer>
+<dialog id="lb" aria-label="Photo viewer"><img id="lb-img" alt=""><div class="lb-bar"><button type="button" id="lb-prev">Previous</button><button type="button" id="lb-close">Close</button><button type="button" id="lb-next">Next</button></div></dialog>
+<script>
+(function(){
+ var b=[].slice.call(document.querySelectorAll('.ph')),d=document.getElementById('lb'),im=document.getElementById('lb-img'),k=0;
+ function show(i){k=(i+b.length)%b.length;im.src=b[k].dataset.src;im.alt=b[k].querySelector('img').alt}
+ b.forEach(function(x,i){x.addEventListener('click',function(){show(i);if(d.showModal)d.showModal()})});
+ document.getElementById('lb-prev').onclick=function(){show(k-1)};
+ document.getElementById('lb-next').onclick=function(){show(k+1)};
+ document.getElementById('lb-close').onclick=function(){d.close()};
+ d.addEventListener('click',function(e){if(e.target===d)d.close()});
+ d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});
+})();
+</script>
+<script>
+(function(){
+ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ // scroll progress bar
+ var bar=document.querySelector('.prog'),tick=false;
+ function prog(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(max>0?h.scrollTop/max:0)+')';tick=false}
+ addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},{passive:true});prog();
+ if(reduce||!('IntersectionObserver' in window)){document.documentElement.classList.remove('js');return}
+ // mark elements that reveal on scroll
+ function mark(list,step){[].forEach.call(list,function(el,i){el.classList.add('rv');el.style.setProperty('--d',(i*step)+'ms')})}
+ mark(document.querySelectorAll('.index h2, .index li, .tnote'),60);
+ [].forEach.call(document.querySelectorAll('.proj-head'),function(h){mark(h.querySelectorAll('.meta, h2, .sum, .scope'),110)});
+ mark(document.querySelectorAll('.cta h2, .cta p, .lines'),120);
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){
+   if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);
+   if(t.classList.contains('grid')){
+     [].forEach.call(t.querySelectorAll('.ph'),function(ph,i){
+       ph.style.setProperty('--d',(i*90)+'ms');ph.classList.add('in');
+       setTimeout(function(){ph.classList.add('done')},1700+i*90);
+     });
+   } else t.classList.add('in');
+ })},{rootMargin:'0px 0px -12% 0px',threshold:0.12});
+ [].forEach.call(document.querySelectorAll('.rv, .grid'),function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
