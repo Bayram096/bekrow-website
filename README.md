@@ -1,6 +1,6 @@
 # bekrow.ca
 
-Static website for Bekrow Construction Ltd., hosted on GitHub Pages.
+Static website for Bekrow Construction, hosted on GitHub Pages.
 
 - `index.html` – main site, commercial only (bekrow.ca)
 - `residential/index.html` – residential site (bekrow.ca/residential). Not linked from the main site, marked `noindex` and left out of the sitemap, so only people given the link will find it.
