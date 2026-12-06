@@ -162,3 +162,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 .faq p{margin:10px 0 0;color:var(--slate)}
 footer a{color:inherit;text-decoration:none}
 footer a:hover{color:#fff}
+
+/* about: intro, founder story, credentials */
+.about-intro{max-width:860px;margin-bottom:56px}
+.about-intro .lead{margin-top:18px}
+.story-grid{align-items:start}
+.story h3{font-size:clamp(24px,2.6vw,30px);font-weight:800;margin-bottom:18px}
+.story p{color:var(--slate);margin:0 0 16px;font-size:16.5px}
+.story .eyebrow{margin-bottom:10px}
+.story .sign{font-family:Archivo,sans-serif;font-weight:700;color:var(--navy);font-size:17px;margin-top:20px}
+.story .sign::before{content:"";display:inline-block;width:28px;height:3px;background:var(--amber);vertical-align:middle;margin-right:12px}
+.creds{list-style:none;padding:0;margin:72px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.creds li{border-top:4px solid var(--amber);padding-top:16px}
+.creds b{display:block;font-family:Archivo,sans-serif;font-size:28px;color:var(--navy);line-height:1.1}
+.creds span{font-size:14px;color:var(--slate)}
+@media (max-width:900px){.creds{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:64px}}
+@media (max-width:560px){.creds{gap:28px 16px}.creds b{font-size:24px}}
+.story-grid .about-img img{aspect-ratio:4/5;object-position:50% 30%}
