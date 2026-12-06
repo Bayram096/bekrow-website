@@ -218,7 +218,7 @@ header.site.scrolled{box-shadow:0 10px 30px rgba(7,21,40,.28)}
 .byline{color:var(--muted);margin:22px 0 0;letter-spacing:.06em}
 .byline a{color:#fff;text-decoration:none;border-bottom:1px solid var(--amber)}
 .post-cover{max-width:960px;margin:-40px auto 0;padding:0 24px;position:relative}
-.post-cover img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.post-cover img{width:100%;aspect-ratio:16/8;object-fit:cover;outline:1px solid rgba(255,255,255,.12);outline-offset:-1px;box-shadow:0 24px 60px rgba(7,21,40,.35)}
 .article{max-width:720px;margin:0 auto;padding:56px 24px 24px;font-size:18px;line-height:1.75;color:var(--ink)}
 .article p{margin:0 0 22px}
 .article h2{font-size:clamp(23px,2.6vw,28px);font-weight:800;margin:48px 0 14px;line-height:1.2}
