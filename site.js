@@ -18,9 +18,10 @@ document.querySelectorAll('[data-close]').forEach(el => el.addEventListener('cli
 document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
 // Quote form. The form's data-subject attribute sets the email subject.
-const form = document.getElementById('quote-form'), status = form.querySelector('.form-status');
-const subject = form.dataset.subject || 'New quote request from bekrow.ca';
-form.addEventListener('submit', async e => {
+// Pages without a form (e.g. Insights) skip this.
+const form = document.getElementById('quote-form'), status = form && form.querySelector('.form-status');
+const subject = (form && form.dataset.subject) || 'New quote request from bekrow.ca';
+if (form) form.addEventListener('submit', async e => {
   e.preventDefault();
   if (!form.reportValidity()) return;
   const data = Object.fromEntries(new FormData(form));
@@ -123,6 +124,10 @@ form.addEventListener('submit', async e => {
   $$('.creds').forEach(c => up($$('li', c), 110));
   $$('.steps').forEach(s => up($$('.step', s), 130));
   $$('.faq').forEach(f => up($$('details', f), 60));
+  $$('.page-head').forEach(h => up($$(':scope > .wrap > *', h), 90));
+  $$('.post-list').forEach(l => up($$('.post-card', l), 110));
+  $$('.post-cover').forEach(c => wipe(c, 150));
+  $$('.post-cta, .post-follow').forEach(c => up([c], 0));
   $$('.contact-lines').forEach(c => up([c], 0, 250));
   $$('#quote-form').forEach(f => up([f], 0, 200));
 
