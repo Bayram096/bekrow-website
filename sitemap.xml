@@ -13,4 +13,13 @@
     <image:image><image:loc>https://bekrow.ca/images/work-7.jpg</image:loc></image:image>
     <image:image><image:loc>https://bekrow.ca/images/work-8.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://bekrow.ca/insights/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://bekrow.ca/insights/hidden-costs-construction-quote/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <image:image><image:loc>https://bekrow.ca/images/insights-hidden-costs.jpg</image:loc></image:image>
+  </url>
 </urlset>
