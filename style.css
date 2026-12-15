@@ -166,7 +166,7 @@ footer a:hover{color:#fff}
 /* about: intro, founder story, credentials */
 .about-intro{max-width:860px;margin-bottom:56px}
 .about-intro .lead{margin-top:18px}
-.story-grid{align-items:start}
+
 .story h3{font-size:clamp(24px,2.6vw,30px);font-weight:800;margin-bottom:18px}
 .story p{color:var(--slate);margin:0 0 16px;font-size:16.5px}
 .story .eyebrow{margin-bottom:10px}
@@ -178,7 +178,7 @@ footer a:hover{color:#fff}
 .creds span{font-size:14px;color:var(--slate)}
 @media (max-width:900px){.creds{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:64px}}
 @media (max-width:560px){.creds{gap:28px 16px}.creds b{font-size:24px}}
-.story-grid .about-img img{aspect-ratio:4/5;object-position:50% 30%}
+.story-solo{max-width:760px}
 
 /* ---- motion (same system as /portfolio). Only active with JS on and motion allowed ---- */
 .prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--amber);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
