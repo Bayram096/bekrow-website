@@ -28,7 +28,7 @@ if (form) form.addEventListener('submit', async e => {
   if (data.botcheck) return;
   delete data.botcheck;
   if (!FORM_KEY) {
-    const labels = {name:'Name', company:'Company', email:'Email', phone:'Phone', project_type:'Project type', location:'Location'};
+    const labels = {request:'Request', name:'Name', company:'Company', email:'Email', phone:'Phone', project_type:'Project type', location:'Location', target_date:'Target opening or completion date'};
     const body = Object.keys(labels).filter(k => k in data).map(k => `${labels[k]}: ${data[k]}`).join('\n') + '\n\n' + data.message;
     location.href = `mailto:${EMAIL}?subject=` + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     status.textContent = `Your email app should open with the details filled in. If it does not, email ${EMAIL} directly.`;
@@ -93,7 +93,7 @@ if (form) form.addEventListener('submit', async e => {
   }
 
   $$('.hero').forEach(h => {
-    up($$('.eyebrow, h1, .lead, .ctas, .stats > div', h), 90);
+    up($$('.eyebrow, .brand, .brand-sub, h1, .lead, .ctas, .stats > div', h), 90);
     const hi = h.querySelector('.hero-img');
     if (hi) {
       wipe(hi, 150);
@@ -107,7 +107,7 @@ if (form) form.addEventListener('submit', async e => {
     $$('.rv.eyebrow', sec).forEach(e => e.classList.add('left'));
   });
   $$('.services').forEach(g => up($$('.card', g), 110));
-  $$('.sub').forEach(s => up([s], 0));
+  $$('.sub, .sec-cta').forEach(s => up([s], 0));
   $$('.chips').forEach(c => up($$('li', c), 35));
   $$('.gallery figure').forEach(f => {
     const n = [...f.closest('.gallery').querySelectorAll('figure')].indexOf(f);
