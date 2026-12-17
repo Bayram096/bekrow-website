@@ -129,7 +129,7 @@ if (form) form.addEventListener('submit', async e => {
   $$('.post-cover').forEach(c => wipe(c, 150));
   $$('.article .fig').forEach(f => wipe(f, 0));
   $$('.summary').forEach(s => up([s], 0));
-  $$('.post-cta, .post-follow').forEach(c => up([c], 0));
+  $$('.post-cta, .post-follow, .author-note, .filter').forEach(c => up([c], 0));
   $$('.contact-lines').forEach(c => up([c], 0, 250));
   $$('#quote-form').forEach(f => up([f], 0, 200));
 
