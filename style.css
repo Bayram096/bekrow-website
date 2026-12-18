@@ -290,3 +290,16 @@ footer .wrap.foot{display:block}
 .author-note p{font-size:16px;line-height:1.65;margin:0 0 16px}
 .author-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:0!important}
 section .creds{margin-top:48px}
+
+/* Round 2 (Dec 2026): Services page, and service names only on the homepage */
+.card h2{font-size:22px;font-weight:700;margin-bottom:12px}
+.services.names{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.services.names .card{padding:28px 24px}
+.services.names .card .ico{margin-bottom:18px}
+.services.names .card h3{font-size:19px;margin:0}
+.svc-page .page-cta{margin-top:56px}
+@media (max-width:1000px){.services.names{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.services.names{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.services.names{grid-template-columns:minmax(0,1fr)}.services.names .card{display:flex;align-items:center;gap:16px;padding:18px 20px}.services.names .card .ico{margin:0;flex:none}}
+.creds.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:700px){.creds.three{grid-template-columns:minmax(0,1fr)}}
