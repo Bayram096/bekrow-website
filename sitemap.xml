@@ -2,44 +2,80 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bekrow.ca/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image><image:loc>https://bekrow.ca/images/hero.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-4.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-5.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-6.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-7.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/work-8.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bekrow.ca/services/</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bekrow.ca/portfolio/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <image:image><image:loc>https://bekrow.ca/images/portfolio/branch-fit-out-calgary.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/portfolio/branch-renovation-winnipeg-downtown.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/portfolio/clinic-reception-bc.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/portfolio/branch-renovation.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/portfolio/branch-renovation-winnipeg-st-vital.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/portfolio/branch-build-out.jpg</image:loc></image:image>
-    <image:image><image:loc>https://bekrow.ca/images/portfolio/heritage-residence.jpg</image:loc></image:image>
+    <lastmod>2026-12-18</lastmod>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_1879.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_1826.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20241005_171044.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_1821.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_1883.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20241005_163751.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_1833.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_1851.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_1897.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/BMO_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/BMO_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20230803_150533.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20230804_145659.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20230824_144826.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20230824_144237.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/BMO_5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/BMO.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Cibc_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/cibc_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_0239.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20240501_074807.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_0220.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_0211.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_0241.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20231030_081039.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20231030_081130.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20231030_081023.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/CIBC.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20231030_081157.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_0103.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/IMG_0122.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20240522_081123.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20240330_082529.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20240214_093518.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20240213_062140.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20240301_005151.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20240301_005157.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Presidents_house_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Presidents_house_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Presidents_House.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Presidents_house_5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Presidents_house_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/bank_director_house.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/20211209_091501.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Balandra_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Balandra_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://bekrow.ca/portfolio/img/Balandra.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bekrow.ca/about/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bekrow.ca/insights/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://bekrow.ca/insights/hidden-costs-construction-quote/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image><image:loc>https://bekrow.ca/images/insights-hidden-costs.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://bekrow.ca/insights/renovating-while-open/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image><image:loc>https://bekrow.ca/images/insights-renovating-open.jpg</image:loc></image:image>
     <image:image><image:loc>https://bekrow.ca/images/insights-renovating-open-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://bekrow.ca/images/insights-renovating-open-2.jpg</image:loc></image:image>
