@@ -107,6 +107,8 @@ if (form) form.addEventListener('submit', async e => {
     $$('.rv.eyebrow', sec).forEach(e => e.classList.add('left'));
   });
   $$('.services').forEach(g => up($$('.card', g), 110));
+  $$('.svc-rows').forEach(g => up($$('.card', g), 80));
+  $$('.who-grid').forEach(g => up($$('.who-item', g), 110));
   $$('.sub, .sec-cta').forEach(s => up([s], 0));
   $$('.chips').forEach(c => up($$('li', c), 35));
   $$('.gallery figure').forEach(f => {
